@@ -1,4 +1,4 @@
--- Criando um banco de dados
+-- Criando um banco de dados \r\n
 CREATE DATABASE DB_ecommerce;
 
 -- Usando um banco de dados
