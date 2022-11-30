@@ -2,6 +2,7 @@ USE DB_ecommerce;
 
 
 /*CRIAÇÃO TABELA DE CLIENTES*/
+
 CREATE TABLE tb_cliente 
 ( id_cliente SMALLINT IDENTITY NOT NULL PRIMARY KEY
   , cpf VARCHAR(11) NOT NULL
@@ -30,6 +31,7 @@ ALTER TABLE tb_cliente2 ALTER COLUMN data_nascimento DATETIME;
 DROP TABLE tb_cliente2
   
 /*CRIAÇÃO TABELA DE EMAILS*/
+
 CREATE TABLE tb_email 
 ( id_email SMALLINT IDENTITY NOT NULL PRIMARY KEY
   , id_cliente SMALLINT 
@@ -39,6 +41,7 @@ CREATE TABLE tb_email
   );
   
 /*CRIAÇÃO TABELA DE TELEFONE*/
+
 CREATE TABLE tb_telefone
 ( id_telefone SMALLINT IDENTITY NOT NULL PRIMARY KEY
   , id_cliente SMALLINT 
@@ -50,6 +53,7 @@ CREATE TABLE tb_telefone
   );
   
 /*CRIAÇÃO TABELA DE PEDIDOS*/
+
 CREATE TABLE tb_pedido
 ( id_pedido SMALLINT IDENTITY NOT NULL PRIMARY KEY
   , id_cliente SMALLINT 
@@ -63,6 +67,7 @@ CREATE TABLE tb_pedido
 
     
 /*CRIAÇÃO TABELA DE PRODUTO*/
+
 CREATE TABLE tb_produto
 ( id_produto SMALLINT IDENTITY NOT NULL PRIMARY KEY
   , desc_produto VARCHAR(255) NOT NULL
@@ -72,6 +77,7 @@ CREATE TABLE tb_produto
 
  
 /*CRIAÇÃO TABELA DE ITEM*/
+
 CREATE TABLE tb_item_pedido
 ( id_item  SMALLINT IDENTITY NOT NULL PRIMARY KEY
   , id_pedido SMALLINT 
