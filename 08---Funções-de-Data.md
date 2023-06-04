@@ -31,6 +31,7 @@ FROM tb_cliente;
 
 -- FORMATANDO DATA
 
+
 SELECT convert(varchar, getdate(), 100)  --'100 = 0',
 
       , convert(varchar, getdate(), 101) --'101: dd-mm-aaaa',
